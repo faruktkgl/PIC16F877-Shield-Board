@@ -48,11 +48,11 @@ oscillator circuit and power supply filtering.
 
 ## Schematic Design
 
-![Schematic](images/schematic.svg)
+![Schematic](images/schematic.SVG)
 
 ## PCB Layout
 
-![PCB Layout](images/PCB_Layout.svg)
+![PCB Layout](images/PCB_Layout.SVG)
 
 ## Bill of Materials
 
