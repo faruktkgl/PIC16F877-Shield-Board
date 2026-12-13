@@ -1,0 +1,19 @@
+Item,Reference,Component,Value,Quantity,Description
+1,U1,Microcontroller,PIC16F877,1,40-pin microcontroller
+2,-,Crystal,20 MHz,1,External oscillator
+3,-,Capacitor,22 pF,2,Crystal load capacitors
+4,-,Capacitor,100 nF,2,Power supply decoupling
+5,-,Electrolytic Capacitor,47 uF,1,Power supply filtering
+6,R1,Resistor,10 kOhm,1,MCLR pull-up
+7,-,Resistor,10 kOhm,1,RB3 PGM pull-down
+8,-,Resistor,330 Ohm,1,LED current limiting
+9,D1,Red LED,Red,1,Power indicator
+10,J1,Terminal Block,2-pin,1,5V power input
+11,J2,Pin Header,6-pin,1,ICSP programming
+12,J3,Pin Header,6-pin,1,PORTA
+13,J4,Pin Header,8-pin,1,PORTB
+14,J5,Pin Header,8-pin,1,PORTC
+15,J6,Pin Header,8-pin,1,PORTD
+16,J7,Pin Header,3-pin,1,PORTE
+17,J8,Pin Header,4-pin,1,Power output
+18,J11,Pin Header,2-pin,1,External reset connection
