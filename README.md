@@ -79,7 +79,7 @@ configured manually.
 4. Configure the power net names as shown below.
 5. Click **OK** to save the configuration.
 
-![Hidden Power Pin Configuration](images/Hidden_Power_Pins.png)
+![Hidden Power Pin Configuration](images/Hidden_Power_Pins.jpeg)
 
 | Hidden Pin | Net Name | Physical Pins |
 |---|---|---|
