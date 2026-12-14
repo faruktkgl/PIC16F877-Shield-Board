@@ -7,7 +7,7 @@ Item,Reference,Component,Value,Quantity,Description
 6,R1,Resistor,10 kOhm,1,MCLR pull-up
 7,-,Resistor,10 kOhm,1,RB3 PGM pull-down
 8,-,Resistor,330 Ohm,1,LED current limiting
-9,D1,Red LED,Red,1,Power indicator
+9,D1,LED,Optional,1,Power indicator
 10,J1,Terminal Block,2-pin,1,5V power input
 11,J2,Pin Header,6-pin,1,ICSP programming
 12,J3,Pin Header,6-pin,1,PORTA
