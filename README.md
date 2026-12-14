@@ -287,59 +287,8 @@ Notes section.
 | Proteus ISIS | Electronic schematic design |
 | Proteus ARES | PCB layout design |
 | CCS C Compiler | C firmware development |
-| GPASM | Assembly and HEX file generation |
 | PICkit 3 | Microcontroller programming hardware |
 | PICkit 3.11 Programmer | Microcontroller programming software |
-
-## Repository Structure
-
-    PIC16F877-Shield-Board/
-    |-- docs/
-    |   |-- bill_of_materials.csv
-    |
-    |-- firmware/
-    |   |-- led_blink.c
-    |   |-- led_blink.hex
-    |
-    |-- hardware/
-    |   |-- PIC.pdsprj
-    |
-    |-- images/
-    |   |-- Project photographs
-    |   |-- Schematic and PCB layout
-    |   |-- Programming documentation
-    |   |-- LED blink demonstration video
-    |
-    |-- README.md
-
-## Project Status
-
-- [x] Electronic schematic design
-- [x] Single-layer PCB layout
-- [x] Physical PCB manufacturing
-- [x] Component assembly
-- [x] Firmware development
-- [x] HEX file generation
-- [x] Microcontroller programming
-- [x] LED blink functional testing
-- [x] Technical documentation
-
-## Applications
-
-- Embedded systems development
-- Microcontroller programming
-- Electronic prototyping
-- Digital input/output experiments
-- PIC-based application development
-- Engineering education
-
-## Future Improvements
-
-- Integrated reset push button footprint
-- Improved connector selection
-- Additional peripheral test applications
-- Extended hardware validation
-- Further PCB layout optimization
 
 ## Author
 
