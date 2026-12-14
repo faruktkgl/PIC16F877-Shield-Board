@@ -304,4 +304,4 @@ purposes.
 
 Verify all electrical connections, component values,
 PCB footprints and programming configurations before
-manufacturing or applying power. (contiunity test)
+manufacturing or applying power. (continuity test)
