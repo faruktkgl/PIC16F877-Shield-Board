@@ -35,16 +35,15 @@ and reset functionality.
 | I/O Pins | 33 |
 | Available Ports | PORTA, PORTB, PORTC, PORTD, PORTE |
 | PCB Type | Single-layer |
-| Programming Interface | ICSP |
+| Programming Interface | PICkit3 |
 | Programmer | PICkit 3 |
 | PCB Design Software | Proteus ISIS & ARES |
-| Firmware Tools | CCS C / GPASM |
+| Firmware Tools | CCS C 
 
 ## Hardware Features
 
 - Access to all five microcontroller I/O ports
 - External 20 MHz crystal oscillator
-- ICSP programming connection
 - External MCLR reset connection
 - Power supply filtering
 - Power indicator LED
@@ -112,8 +111,6 @@ RB0 digital output of the microcontroller.
 - [CCS C Example](firmware/led_blink.c)
 - [Download HEX File](firmware/led_blink.hex)
 
-The provided HEX file was assembled using GPASM
-from an equivalent PIC assembly implementation.
 
 An external LED and a suitable current-limiting resistor
 are required for the RB0 test.
@@ -139,7 +136,6 @@ The component list is available in CSV format.
 - Proteus ISIS
 - Proteus ARES
 - CCS C Compiler
-- GPASM Assembler
 - PICkit 3
 
 ## Repository Structure
