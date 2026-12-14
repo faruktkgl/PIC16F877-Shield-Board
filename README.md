@@ -139,7 +139,7 @@ before connecting it to the target board.
 Always verify the connector orientation and signal
 assignments before connecting the programmer.
 
-**Image Source:** [Original image source](SOURCE_URL)
+**Image Source:** [Original image source]([SOURCE_URL](https://components101.com/misc/pickit3-programmer-debugger-pinout-connections-datasheet))
 
 
 ### Programming Interface
