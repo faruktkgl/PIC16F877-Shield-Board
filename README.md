@@ -345,20 +345,12 @@ Notes section.
 - Extended hardware validation
 - Further PCB layout optimization
 
-## References
-
-- [Microchip PIC16F877](https://www.microchip.com/en-us/product/PIC16F877)
-- [PIC16F87X Datasheet](https://ww1.microchip.com/downloads/en/devicedoc/30292aj.pdf)
-- [PICkit 3 User's Guide](https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/UserGuides/52116A.pdf)
-- [Components101 – PICkit 3 Pinout](https://components101.com/misc/pickit3-programmer-debugger-pinout-connections-datasheet)
-
 ## Author
 
 **Ömer Faruk TOKOĞLU**
 
 Computer Engineer | MSc Student
 
-[GitHub Profile](https://github.com/faruktkgl)
 
 ## Disclaimer
 
