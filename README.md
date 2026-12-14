@@ -62,6 +62,41 @@ and I/O port headers.
 
 ![Schematic Design](images/schematic.SVG)
 
+### Hidden Power Pin Configuration
+
+In Proteus ISIS, the PIC16F877 power supply pins
+are hidden by default in the schematic symbol.
+
+To ensure correct electrical connections and PCB
+layout generation, the hidden power pins were
+configured manually.
+
+#### Configuration Procedure
+
+1. Open the schematic in Proteus ISIS.
+2. Right-click on the PIC16F877 microcontroller.
+3. Select **Edit Hidden Power Pins**.
+4. Configure the power net names as shown below.
+5. Click **OK** to save the configuration.
+
+![Hidden Power Pin Configuration](images/Hidden_Power_Pins.png)
+
+| Hidden Pin | Net Name | Physical Pins |
+|---|---|---|
+| VDD | +5V | 11, 32 |
+| VSS | GND | 12, 31 |
+
+> [!IMPORTANT]
+> The hidden power pin net names must match the
+> corresponding power supply net names used in the
+> schematic. Incorrect configuration may result in
+> missing power connections in the PCB layout.
+
+Before manufacturing the PCB, verify that both VDD
+pins are connected to +5V and both VSS pins are
+connected to GND.
+
+
 ## PCB Layout
 
 The single-layer PCB was designed using Proteus ARES.
