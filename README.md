@@ -118,6 +118,30 @@ PICkit 3 was used to program the PIC16F877 microcontroller.
 
 ![PICkit 3 Programmer](images/PICkit3_Programmer.jpeg)
 
+### PICkit 3 Connector Pinout
+
+The PICkit 3 programmer features a six-pin ICSP connector.
+
+The pin 1 indicator on the programmer must be checked
+before connecting it to the target board.
+
+![PICkit 3 Connector Pinout](images/PICkit3_Pinout.png)
+
+| Pin | Signal | Description |
+|---|---|---|
+| 1 | MCLR / VPP | Programming voltage |
+| 2 | VDD | Target supply voltage (5V) |
+| 3 | VSS | Ground (GND) |
+| 4 | PGD | Programming data |
+| 5 | PGC | Programming clock |
+| 6 | AUX | Not connected in this project |
+
+Always verify the connector orientation and signal
+assignments before connecting the programmer.
+
+**Image Source:** [Original image source](SOURCE_URL)
+
+
 ### Programming Interface
 
 ![PICkit 3 Interface](images/PICkit3_Interface.jpeg)
