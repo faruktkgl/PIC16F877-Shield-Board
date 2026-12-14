@@ -39,7 +39,7 @@ programming connections, power supply pins and reset functionality.
 | Programmer Hardware | PICkit 3 |
 | Programming Software | PICkit 3.11 Programmer |
 | PCB Design Software | Proteus ISIS & ARES |
-| Firmware Tools | CCS C Compiler, GPASM |
+| Firmware Tools | CCS C Compiler |
 
 ## Hardware Features
 
@@ -226,10 +226,6 @@ RB0 digital output of the microcontroller.
 | Oscillator Mode | HS |
 | LED ON Duration | 1000 ms |
 | LED OFF Duration | 1000 ms |
-| Blink Frequency | 0.5 Hz |
-| Duty Cycle | 50% |
-| Watchdog Timer | Disabled |
-| Low Voltage Programming | Disabled |
 
 ### Firmware Files
 
@@ -359,8 +355,4 @@ purposes.
 
 Verify all electrical connections, component values,
 PCB footprints and programming configurations before
-manufacturing or applying power.
-
-The documented functional test is limited to the
-LED blink application and does not represent complete
-validation of all microcontroller peripherals.
+manufacturing or applying power. (contiunity test)
