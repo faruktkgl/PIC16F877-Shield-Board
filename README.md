@@ -76,6 +76,40 @@ The designed PCB was physically manufactured and assembled.
 
 ![PCB Bottom View](images/PCB_Bottom_View.jpeg)
 
+## Hardware Implementation Notes
+
+During the physical manufacturing and assembly process,
+some component adaptations were made based on the
+available materials.
+
+### Resistor Substitution
+
+Since a 10 kΩ resistor was not available during assembly,
+two 20 kΩ resistors were connected in parallel to obtain
+an equivalent resistance of 10 kΩ.
+
+R_eq = (20 kΩ × 20 kΩ) / (20 kΩ + 20 kΩ) = 10 kΩ
+
+For future implementations, a single 10 kΩ resistor
+is recommended to simplify assembly.
+
+### Reset Button Connection
+
+A pin header was used for the external reset button
+connection in the manufactured prototype.
+
+For future implementations, the following alternatives
+are recommended:
+
+- Use a suitable terminal block (TBLOCK) for a more
+  secure external button connection.
+- Measure the actual pin spacing and dimensions of
+  the push button and create a custom PCB footprint
+  in Proteus ARES.
+
+These alternatives can improve mechanical stability,
+connection reliability and assembly convenience.
+
 ## Programming Setup
 
 PICkit 3 was used to program the PIC16F877 microcontroller.
@@ -168,7 +202,7 @@ The component list is available in CSV format.
 
 ## Author
 
-Faruk Tokgül
+Ömer Faruk TOKOĞLU
 
 Computer Engineer | MSc Student
 
@@ -181,3 +215,5 @@ applying power.
 
 The documented functional test is limited to the LED blink
 application.
+
+
